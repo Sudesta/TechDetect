@@ -1,0 +1,1048 @@
+{
+  "dataset": "datasets/sorun_verisi.csv",
+  "evaluation": "5-fold stratified out-of-fold predictions; preprocessing fit inside each fold",
+  "random_state": 42,
+  "rows_before_exact_deduplication": 100,
+  "rows_after_exact_deduplication": 100,
+  "exact_duplicates_removed": 0,
+  "class_counts": {
+    "DNS": 21,
+    "Donanim": 18,
+    "Surucu_yazilim": 19,
+    "Tarayici": 19,
+    "Wifi_modem": 23
+  },
+  "selected_model": "LogisticRegression",
+  "selection_metric": "macro_f1, then accuracy as tie-breaker",
+  "model_comparison": [
+    {
+      "model": "DecisionTreeClassifier",
+      "accuracy": 0.72,
+      "macro_precision": 0.7305394167236272,
+      "macro_recall": 0.7251716247139589,
+      "macro_f1": 0.7196998123827392,
+      "fold_macro_f1": [
+        0.6414285714285713,
+        0.7912698412698413,
+        0.546031746031746,
+        0.7853968253968253,
+        0.7851515151515152
+      ],
+      "fold_macro_f1_mean": 0.7098556998556999,
+      "fold_macro_f1_sd": 0.11127077741098418,
+      "fold_accuracy_mean": 0.7200000000000001,
+      "fold_accuracy_sd": 0.11510864433221339,
+      "weighted_f1": 0.720984052532833,
+      "labels": [
+        "DNS",
+        "Donanim",
+        "Surucu_yazilim",
+        "Tarayici",
+        "Wifi_modem"
+      ],
+      "confusion_matrix": [
+        [
+          14,
+          0,
+          0,
+          7,
+          0
+        ],
+        [
+          0,
+          15,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          17,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          2,
+          11,
+          0
+        ],
+        [
+          1,
+          3,
+          2,
+          2,
+          15
+        ]
+      ],
+      "per_class": {
+        "DNS": {
+          "precision": 0.7368421052631579,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.7,
+          "support": 21.0
+        },
+        "Donanim": {
+          "precision": 0.6818181818181818,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.75,
+          "support": 18.0
+        },
+        "Surucu_yazilim": {
+          "precision": 0.7727272727272727,
+          "recall": 0.8947368421052632,
+          "f1-score": 0.8292682926829268,
+          "support": 19.0
+        },
+        "Tarayici": {
+          "precision": 0.5238095238095238,
+          "recall": 0.5789473684210527,
+          "f1-score": 0.55,
+          "support": 19.0
+        },
+        "Wifi_modem": {
+          "precision": 0.9375,
+          "recall": 0.6521739130434783,
+          "f1-score": 0.7692307692307693,
+          "support": 23.0
+        },
+        "accuracy": 0.72,
+        "macro avg": {
+          "precision": 0.7305394167236272,
+          "recall": 0.7251716247139589,
+          "f1-score": 0.7196998123827392,
+          "support": 100.0
+        },
+        "weighted avg": {
+          "precision": 0.7394311061745271,
+          "recall": 0.72,
+          "f1-score": 0.720984052532833,
+          "support": 100.0
+        }
+      }
+    },
+    {
+      "model": "RandomForestClassifier",
+      "accuracy": 0.73,
+      "macro_precision": 0.7330663615560641,
+      "macro_recall": 0.7310341070066471,
+      "macro_f1": 0.7290550040229116,
+      "fold_macro_f1": [
+        0.6492063492063492,
+        0.7498989898989898,
+        0.8028571428571428,
+        0.7468253968253968,
+        0.6642857142857143
+      ],
+      "fold_macro_f1_mean": 0.7226147186147186,
+      "fold_macro_f1_sd": 0.06434379630633504,
+      "fold_accuracy_mean": 0.73,
+      "fold_accuracy_sd": 0.05700877125495691,
+      "weighted_f1": 0.7315092444360738,
+      "labels": [
+        "DNS",
+        "Donanim",
+        "Surucu_yazilim",
+        "Tarayici",
+        "Wifi_modem"
+      ],
+      "confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          5,
+          1
+        ],
+        [
+          0,
+          15,
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          15,
+          1,
+          0
+        ],
+        [
+          3,
+          2,
+          3,
+          11,
+          0
+        ],
+        [
+          1,
+          0,
+          3,
+          2,
+          17
+        ]
+      ],
+      "per_class": {
+        "DNS": {
+          "precision": 0.75,
+          "recall": 0.7142857142857143,
+          "f1-score": 0.7317073170731707,
+          "support": 21.0
+        },
+        "Donanim": {
+          "precision": 0.7894736842105263,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.8108108108108109,
+          "support": 18.0
+        },
+        "Surucu_yazilim": {
+          "precision": 0.6521739130434783,
+          "recall": 0.7894736842105263,
+          "f1-score": 0.7142857142857143,
+          "support": 19.0
+        },
+        "Tarayici": {
+          "precision": 0.5789473684210527,
+          "recall": 0.5789473684210527,
+          "f1-score": 0.5789473684210527,
+          "support": 19.0
+        },
+        "Wifi_modem": {
+          "precision": 0.8947368421052632,
+          "recall": 0.7391304347826086,
+          "f1-score": 0.8095238095238095,
+          "support": 23.0
+        },
+        "accuracy": 0.73,
+        "macro avg": {
+          "precision": 0.7330663615560641,
+          "recall": 0.7310341070066471,
+          "f1-score": 0.7290550040229116,
+          "support": 100.0
+        },
+        "weighted avg": {
+          "precision": 0.7393077803203661,
+          "recall": 0.73,
+          "f1-score": 0.7315092444360738,
+          "support": 100.0
+        }
+      }
+    },
+    {
+      "model": "ExtraTreesClassifier",
+      "accuracy": 0.67,
+      "macro_precision": 0.6797823435594333,
+      "macro_recall": 0.6663651883331517,
+      "macro_f1": 0.6683730420315787,
+      "fold_macro_f1": [
+        0.7095238095238096,
+        0.63,
+        0.803968253968254,
+        0.5842857142857143,
+        0.5433333333333333
+      ],
+      "fold_macro_f1_mean": 0.6542222222222223,
+      "fold_macro_f1_sd": 0.10399076455689099,
+      "fold_accuracy_mean": 0.67,
+      "fold_accuracy_sd": 0.08366600265340758,
+      "weighted_f1": 0.676246539222149,
+      "labels": [
+        "DNS",
+        "Donanim",
+        "Surucu_yazilim",
+        "Tarayici",
+        "Wifi_modem"
+      ],
+      "confusion_matrix": [
+        [
+          16,
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          11,
+          6,
+          0,
+          1
+        ],
+        [
+          1,
+          5,
+          12,
+          1,
+          0
+        ],
+        [
+          3,
+          2,
+          2,
+          12,
+          0
+        ],
+        [
+          1,
+          1,
+          2,
+          3,
+          16
+        ]
+      ],
+      "per_class": {
+        "DNS": {
+          "precision": 0.7619047619047619,
+          "recall": 0.7619047619047619,
+          "f1-score": 0.7619047619047619,
+          "support": 21.0
+        },
+        "Donanim": {
+          "precision": 0.5789473684210527,
+          "recall": 0.6111111111111112,
+          "f1-score": 0.5945945945945946,
+          "support": 18.0
+        },
+        "Surucu_yazilim": {
+          "precision": 0.5454545454545454,
+          "recall": 0.631578947368421,
+          "f1-score": 0.5853658536585366,
+          "support": 19.0
+        },
+        "Tarayici": {
+          "precision": 0.5714285714285714,
+          "recall": 0.631578947368421,
+          "f1-score": 0.6,
+          "support": 19.0
+        },
+        "Wifi_modem": {
+          "precision": 0.9411764705882353,
+          "recall": 0.6956521739130435,
+          "f1-score": 0.8,
+          "support": 23.0
+        },
+        "accuracy": 0.67,
+        "macro avg": {
+          "precision": 0.6797823435594333,
+          "recall": 0.6663651883331517,
+          "f1-score": 0.6683730420315787,
+          "support": 100.0
+        },
+        "weighted avg": {
+          "precision": 0.6928889067588758,
+          "recall": 0.67,
+          "f1-score": 0.676246539222149,
+          "support": 100.0
+        }
+      }
+    },
+    {
+      "model": "GradientBoostingClassifier",
+      "accuracy": 0.72,
+      "macro_precision": 0.7217171717171716,
+      "macro_recall": 0.7190948385456395,
+      "macro_f1": 0.7200606841378736,
+      "fold_macro_f1": [
+        0.5732323232323232,
+        0.80021645021645,
+        0.65,
+        0.7968253968253968,
+        0.7253679653679653
+      ],
+      "fold_macro_f1_mean": 0.709128427128427,
+      "fold_macro_f1_sd": 0.09774383739547371,
+      "fold_accuracy_mean": 0.72,
+      "fold_accuracy_sd": 0.09082951062292477,
+      "weighted_f1": 0.719941425839496,
+      "labels": [
+        "DNS",
+        "Donanim",
+        "Surucu_yazilim",
+        "Tarayici",
+        "Wifi_modem"
+      ],
+      "confusion_matrix": [
+        [
+          14,
+          0,
+          0,
+          5,
+          2
+        ],
+        [
+          0,
+          14,
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          16,
+          1,
+          1
+        ],
+        [
+          6,
+          2,
+          1,
+          10,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          1,
+          18
+        ]
+      ],
+      "per_class": {
+        "DNS": {
+          "precision": 0.6363636363636364,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.6511627906976745,
+          "support": 21.0
+        },
+        "Donanim": {
+          "precision": 0.7777777777777778,
+          "recall": 0.7777777777777778,
+          "f1-score": 0.7777777777777778,
+          "support": 18.0
+        },
+        "Surucu_yazilim": {
+          "precision": 0.8888888888888888,
+          "recall": 0.8421052631578947,
+          "f1-score": 0.8648648648648649,
+          "support": 19.0
+        },
+        "Tarayici": {
+          "precision": 0.5555555555555556,
+          "recall": 0.5263157894736842,
+          "f1-score": 0.5405405405405406,
+          "support": 19.0
+        },
+        "Wifi_modem": {
+          "precision": 0.75,
+          "recall": 0.782608695652174,
+          "f1-score": 0.7659574468085106,
+          "support": 23.0
+        },
+        "accuracy": 0.72,
+        "macro avg": {
+          "precision": 0.7217171717171716,
+          "recall": 0.7190948385456395,
+          "f1-score": 0.7200606841378736,
+          "support": 100.0
+        },
+        "weighted avg": {
+          "precision": 0.720580808080808,
+          "recall": 0.72,
+          "f1-score": 0.719941425839496,
+          "support": 100.0
+        }
+      }
+    },
+    {
+      "model": "LogisticRegression",
+      "accuracy": 0.75,
+      "macro_precision": 0.7619047619047619,
+      "macro_recall": 0.7524971849914641,
+      "macro_f1": 0.7481180081180081,
+      "fold_macro_f1": [
+        0.803968253968254,
+        0.6949927849927849,
+        0.8484126984126984,
+        0.7949206349206348,
+        0.5477777777777778
+      ],
+      "fold_macro_f1_mean": 0.73801443001443,
+      "fold_macro_f1_sd": 0.1202256695873145,
+      "fold_accuracy_mean": 0.75,
+      "fold_accuracy_sd": 0.10000000000000002,
+      "weighted_f1": 0.752104049104049,
+      "labels": [
+        "DNS",
+        "Donanim",
+        "Surucu_yazilim",
+        "Tarayici",
+        "Wifi_modem"
+      ],
+      "confusion_matrix": [
+        [
+          17,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          16,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          5,
+          12,
+          1,
+          0
+        ],
+        [
+          1,
+          3,
+          1,
+          14,
+          0
+        ],
+        [
+          2,
+          0,
+          3,
+          2,
+          16
+        ]
+      ],
+      "per_class": {
+        "DNS": {
+          "precision": 0.8095238095238095,
+          "recall": 0.8095238095238095,
+          "f1-score": 0.8095238095238095,
+          "support": 21.0
+        },
+        "Donanim": {
+          "precision": 0.6666666666666666,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.7619047619047619,
+          "support": 18.0
+        },
+        "Surucu_yazilim": {
+          "precision": 0.6666666666666666,
+          "recall": 0.631578947368421,
+          "f1-score": 0.6486486486486487,
+          "support": 19.0
+        },
+        "Tarayici": {
+          "precision": 0.6666666666666666,
+          "recall": 0.7368421052631579,
+          "f1-score": 0.7,
+          "support": 19.0
+        },
+        "Wifi_modem": {
+          "precision": 1.0,
+          "recall": 0.6956521739130435,
+          "f1-score": 0.8205128205128205,
+          "support": 23.0
+        },
+        "accuracy": 0.75,
+        "macro avg": {
+          "precision": 0.7619047619047619,
+          "recall": 0.7524971849914641,
+          "f1-score": 0.7481180081180081,
+          "support": 100.0
+        },
+        "weighted avg": {
+          "precision": 0.7733333333333333,
+          "recall": 0.75,
+          "f1-score": 0.752104049104049,
+          "support": 100.0
+        }
+      }
+    }
+  ],
+  "questionnaire_experiment": {
+    "change_tested": "Skip the existing other-browser question for non-browser symptoms and use its existing \"denenmedi\" value.",
+    "new_model_features": 0,
+    "baseline_macro_f1": 0.7481180081180081,
+    "conditional_macro_f1": 0.7269637508405159,
+    "delta_macro_f1": -0.021154257277492206,
+    "adopted": false,
+    "note": "The conditional version is not used when its cross-validated class differentiation is lower."
+  },
+  "confidence_policy": {
+    "minimum_validation_samples": 200,
+    "minimum_brier_relative_improvement": 0.05,
+    "require_log_loss_improvement": true,
+    "maximum_top_label_ece": 0.1,
+    "low_confidence_threshold": 0.6,
+    "reliability_bins": 5
+  },
+  "confidence_evaluation": {
+    "evaluation": "nested cross-validation: 5 stratified outer folds; calibration fit only within each outer training fold using 3 inner folds",
+    "validation_samples": 100,
+    "confidence_eligible": false,
+    "selected_calibration": null,
+    "policy": {
+      "minimum_validation_samples": 200,
+      "minimum_brier_relative_improvement": 0.05,
+      "require_log_loss_improvement": true,
+      "maximum_top_label_ece": 0.1,
+      "low_confidence_threshold": 0.6,
+      "reliability_bins": 5
+    },
+    "methods": {
+      "raw": {
+        "accuracy": 0.75,
+        "macro_f1": 0.7481180081180081,
+        "multiclass_brier_score": 0.429089136926555,
+        "log_loss": 0.8838079826112657,
+        "top_label_ece": 0.1730588039340206,
+        "top_label_calibration_curve": [
+          {
+            "mean_predicted": 0.34524483348055723,
+            "observed_frequency": 0.7333333333333333,
+            "count": 15
+          },
+          {
+            "mean_predicted": 0.49273271562404586,
+            "observed_frequency": 0.5952380952380952,
+            "count": 42
+          },
+          {
+            "mean_predicted": 0.6966909301230378,
+            "observed_frequency": 0.8709677419354839,
+            "count": 31
+          },
+          {
+            "mean_predicted": 0.8519378511971235,
+            "observed_frequency": 1.0,
+            "count": 12
+          }
+        ],
+        "per_class_calibration_curves": {
+          "DNS": [
+            {
+              "mean_predicted": 0.07071969451871814,
+              "observed_frequency": 0.030303030303030304,
+              "count": 66
+            },
+            {
+              "mean_predicted": 0.2872416755150851,
+              "observed_frequency": 0.26666666666666666,
+              "count": 15
+            },
+            {
+              "mean_predicted": 0.4783371324627917,
+              "observed_frequency": 0.42857142857142855,
+              "count": 7
+            },
+            {
+              "mean_predicted": 0.6986671000417712,
+              "observed_frequency": 1.0,
+              "count": 12
+            }
+          ],
+          "Donanim": [
+            {
+              "mean_predicted": 0.04162915078706134,
+              "observed_frequency": 0.014705882352941176,
+              "count": 68
+            },
+            {
+              "mean_predicted": 0.2861170139645597,
+              "observed_frequency": 0.18181818181818182,
+              "count": 11
+            },
+            {
+              "mean_predicted": 0.5067691750992488,
+              "observed_frequency": 0.5454545454545454,
+              "count": 11
+            },
+            {
+              "mean_predicted": 0.68973491790898,
+              "observed_frequency": 0.875,
+              "count": 8
+            },
+            {
+              "mean_predicted": 0.829254855814995,
+              "observed_frequency": 1.0,
+              "count": 2
+            }
+          ],
+          "Surucu_yazilim": [
+            {
+              "mean_predicted": 0.10328258351601466,
+              "observed_frequency": 0.058823529411764705,
+              "count": 68
+            },
+            {
+              "mean_predicted": 0.29632498290182163,
+              "observed_frequency": 0.3157894736842105,
+              "count": 19
+            },
+            {
+              "mean_predicted": 0.4890472409548192,
+              "observed_frequency": 0.6666666666666666,
+              "count": 12
+            },
+            {
+              "mean_predicted": 0.6108607599341911,
+              "observed_frequency": 1.0,
+              "count": 1
+            }
+          ],
+          "Tarayici": [
+            {
+              "mean_predicted": 0.09533809344522891,
+              "observed_frequency": 0.056338028169014086,
+              "count": 71
+            },
+            {
+              "mean_predicted": 0.28178287577794253,
+              "observed_frequency": 0.45454545454545453,
+              "count": 11
+            },
+            {
+              "mean_predicted": 0.4776669864875614,
+              "observed_frequency": 0.5833333333333334,
+              "count": 12
+            },
+            {
+              "mean_predicted": 0.6722802833141086,
+              "observed_frequency": 0.4,
+              "count": 5
+            },
+            {
+              "mean_predicted": 0.8104208792369331,
+              "observed_frequency": 1.0,
+              "count": 1
+            }
+          ],
+          "Wifi_modem": [
+            {
+              "mean_predicted": 0.08579262665484459,
+              "observed_frequency": 0.0547945205479452,
+              "count": 73
+            },
+            {
+              "mean_predicted": 0.27690375435208775,
+              "observed_frequency": 0.3333333333333333,
+              "count": 12
+            },
+            {
+              "mean_predicted": 0.5940275706675597,
+              "observed_frequency": 1.0,
+              "count": 1
+            },
+            {
+              "mean_predicted": 0.7446544227072692,
+              "observed_frequency": 1.0,
+              "count": 5
+            },
+            {
+              "mean_predicted": 0.8615915137220624,
+              "observed_frequency": 1.0,
+              "count": 9
+            }
+          ]
+        }
+      },
+      "sigmoid": {
+        "accuracy": 0.72,
+        "macro_f1": 0.7155750555750556,
+        "multiclass_brier_score": 0.4575024822921017,
+        "log_loss": 0.9380060737733907,
+        "top_label_ece": 0.18269835089162503,
+        "top_label_calibration_curve": [
+          {
+            "mean_predicted": 0.35245437346144587,
+            "observed_frequency": 0.5333333333333333,
+            "count": 15
+          },
+          {
+            "mean_predicted": 0.4876647375831404,
+            "observed_frequency": 0.6086956521739131,
+            "count": 46
+          },
+          {
+            "mean_predicted": 0.6669428558997783,
+            "observed_frequency": 0.9230769230769231,
+            "count": 39
+          }
+        ],
+        "per_class_calibration_curves": {
+          "DNS": [
+            {
+              "mean_predicted": 0.07038132971266246,
+              "observed_frequency": 0.03225806451612903,
+              "count": 62
+            },
+            {
+              "mean_predicted": 0.2885480959591996,
+              "observed_frequency": 0.2777777777777778,
+              "count": 18
+            },
+            {
+              "mean_predicted": 0.4861093245223378,
+              "observed_frequency": 0.4,
+              "count": 10
+            },
+            {
+              "mean_predicted": 0.6309701748373893,
+              "observed_frequency": 1.0,
+              "count": 10
+            }
+          ],
+          "Donanim": [
+            {
+              "mean_predicted": 0.048075018249669955,
+              "observed_frequency": 0.014925373134328358,
+              "count": 67
+            },
+            {
+              "mean_predicted": 0.29345376190010247,
+              "observed_frequency": 0.09090909090909091,
+              "count": 11
+            },
+            {
+              "mean_predicted": 0.48659164304229807,
+              "observed_frequency": 0.5833333333333334,
+              "count": 12
+            },
+            {
+              "mean_predicted": 0.6491056425498374,
+              "observed_frequency": 0.9,
+              "count": 10
+            }
+          ],
+          "Surucu_yazilim": [
+            {
+              "mean_predicted": 0.0934312571433339,
+              "observed_frequency": 0.06060606060606061,
+              "count": 66
+            },
+            {
+              "mean_predicted": 0.28563599693057945,
+              "observed_frequency": 0.2631578947368421,
+              "count": 19
+            },
+            {
+              "mean_predicted": 0.4710608652240373,
+              "observed_frequency": 0.6666666666666666,
+              "count": 15
+            }
+          ],
+          "Tarayici": [
+            {
+              "mean_predicted": 0.10786163712906344,
+              "observed_frequency": 0.057971014492753624,
+              "count": 69
+            },
+            {
+              "mean_predicted": 0.29514517199631507,
+              "observed_frequency": 0.375,
+              "count": 16
+            },
+            {
+              "mean_predicted": 0.48940046564871065,
+              "observed_frequency": 0.6,
+              "count": 10
+            },
+            {
+              "mean_predicted": 0.6415008400232397,
+              "observed_frequency": 0.6,
+              "count": 5
+            }
+          ],
+          "Wifi_modem": [
+            {
+              "mean_predicted": 0.08997800557421401,
+              "observed_frequency": 0.058823529411764705,
+              "count": 68
+            },
+            {
+              "mean_predicted": 0.28541657734829146,
+              "observed_frequency": 0.23529411764705882,
+              "count": 17
+            },
+            {
+              "mean_predicted": 0.5936834292953722,
+              "observed_frequency": 1.0,
+              "count": 1
+            },
+            {
+              "mean_predicted": 0.714464929007349,
+              "observed_frequency": 1.0,
+              "count": 14
+            }
+          ]
+        },
+        "brier_relative_improvement": -0.06621781564796432
+      },
+      "isotonic": {
+        "accuracy": 0.74,
+        "macro_f1": 0.7405537705537705,
+        "multiclass_brier_score": 0.41160193254149746,
+        "log_loss": 2.4794012309037123,
+        "top_label_ece": 0.06473305508905622,
+        "top_label_calibration_curve": [
+          {
+            "mean_predicted": 0.37414646250916844,
+            "observed_frequency": 0.0,
+            "count": 4
+          },
+          {
+            "mean_predicted": 0.5211047311963202,
+            "observed_frequency": 0.6428571428571429,
+            "count": 28
+          },
+          {
+            "mean_predicted": 0.7043491008232582,
+            "observed_frequency": 0.7419354838709677,
+            "count": 31
+          },
+          {
+            "mean_predicted": 0.8810142092462996,
+            "observed_frequency": 0.8918918918918919,
+            "count": 37
+          }
+        ],
+        "per_class_calibration_curves": {
+          "DNS": [
+            {
+              "mean_predicted": 0.03201850804919996,
+              "observed_frequency": 0.05714285714285714,
+              "count": 70
+            },
+            {
+              "mean_predicted": 0.30244053747753596,
+              "observed_frequency": 0.0,
+              "count": 7
+            },
+            {
+              "mean_predicted": 0.5039350801956863,
+              "observed_frequency": 0.5,
+              "count": 10
+            },
+            {
+              "mean_predicted": 0.6852710208724323,
+              "observed_frequency": 0.8571428571428571,
+              "count": 7
+            },
+            {
+              "mean_predicted": 0.8683344006230947,
+              "observed_frequency": 1.0,
+              "count": 6
+            }
+          ],
+          "Donanim": [
+            {
+              "mean_predicted": 0.010892814897891226,
+              "observed_frequency": 0.013888888888888888,
+              "count": 72
+            },
+            {
+              "mean_predicted": 0.28041854472504635,
+              "observed_frequency": 0.2,
+              "count": 10
+            },
+            {
+              "mean_predicted": 0.502229555822992,
+              "observed_frequency": 0.75,
+              "count": 4
+            },
+            {
+              "mean_predicted": 0.73649021964637,
+              "observed_frequency": 0.8571428571428571,
+              "count": 7
+            },
+            {
+              "mean_predicted": 0.8634917059833389,
+              "observed_frequency": 0.8571428571428571,
+              "count": 7
+            }
+          ],
+          "Surucu_yazilim": [
+            {
+              "mean_predicted": 0.05669020161900536,
+              "observed_frequency": 0.045454545454545456,
+              "count": 66
+            },
+            {
+              "mean_predicted": 0.3064108629895911,
+              "observed_frequency": 0.08333333333333333,
+              "count": 12
+            },
+            {
+              "mean_predicted": 0.5023726110195418,
+              "observed_frequency": 0.6666666666666666,
+              "count": 9
+            },
+            {
+              "mean_predicted": 0.6649728882122847,
+              "observed_frequency": 0.625,
+              "count": 8
+            },
+            {
+              "mean_predicted": 0.8196615726243024,
+              "observed_frequency": 0.8,
+              "count": 5
+            }
+          ],
+          "Tarayici": [
+            {
+              "mean_predicted": 0.0533311433250612,
+              "observed_frequency": 0.058823529411764705,
+              "count": 68
+            },
+            {
+              "mean_predicted": 0.2935149576854593,
+              "observed_frequency": 0.18181818181818182,
+              "count": 11
+            },
+            {
+              "mean_predicted": 0.5348507302043304,
+              "observed_frequency": 0.625,
+              "count": 8
+            },
+            {
+              "mean_predicted": 0.7216781281480731,
+              "observed_frequency": 0.5714285714285714,
+              "count": 7
+            },
+            {
+              "mean_predicted": 0.9108449683516172,
+              "observed_frequency": 0.6666666666666666,
+              "count": 6
+            }
+          ],
+          "Wifi_modem": [
+            {
+              "mean_predicted": 0.052109350439510815,
+              "observed_frequency": 0.05555555555555555,
+              "count": 72
+            },
+            {
+              "mean_predicted": 0.27663036819416786,
+              "observed_frequency": 0.3333333333333333,
+              "count": 12
+            },
+            {
+              "mean_predicted": 0.42727272727272725,
+              "observed_frequency": 0.0,
+              "count": 1
+            },
+            {
+              "mean_predicted": 0.7554817195772997,
+              "observed_frequency": 1.0,
+              "count": 2
+            },
+            {
+              "mean_predicted": 0.9061307479430712,
+              "observed_frequency": 1.0,
+              "count": 13
+            }
+          ]
+        },
+        "brier_relative_improvement": 0.04075424633285628
+      }
+    },
+    "note": "ECE is top-label expected calibration error; class-wise reliability curves use five probability bins. Calibration estimates are uncertain on a small dataset."
+  }
+}
