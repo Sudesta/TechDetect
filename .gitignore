@@ -12,3 +12,9 @@ frontend/dist/
 frontend/.vite/
 
 /backend/datasets/customer_support_tickets.csv
+
+# Excluded datasets - privacy and licensing review
+/backend/datasets/customer_support_tickets.csv
+/backend/datasets/IT Support Ticket Data.csv
+/backend/datasets/all_tickets_processed_improved_v3.csv
+/backend/datasets/Laptop_Motherboard_Health_Monitoring_Dataset.csv
